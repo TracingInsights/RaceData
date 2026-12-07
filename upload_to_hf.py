@@ -42,6 +42,7 @@ TABLES: list[tuple[str, str, str]] = [
 ]
 
 README_YAML_HEADER = """---
+license: cc-by-nc-sa-4.0
 task_categories:
   - tabular-classification
   - tabular-regression
@@ -81,6 +82,27 @@ def build_readme() -> str:
     lines.append("# Load the circuits table")
     lines.append('ds = load_dataset("tracinginsights/RaceData", "circuits")')
     lines.append("```")
+    lines.append("")
+    lines.append("## Data Sources and Attribution")
+    lines.append("")
+    lines.append(
+        "Data provided by the [jolpica-f1](https://github.com/jolpica/jolpica-f1) "
+        "project, subject to its "
+        "[Terms of Use](https://github.com/jolpica/jolpica-f1/blob/main/TERMS.md), "
+        "through the Kaggle datasets "
+        "[jtrotman/formula-1-race-data](https://www.kaggle.com/datasets/jtrotman/formula-1-race-data) "
+        "and [jtrotman/formula-1-race-events](https://www.kaggle.com/datasets/jtrotman/formula-1-race-events), "
+        "whose recent data also comes from jolpica-f1. "
+        "Source: [TracingInsights/RaceData](https://github.com/TracingInsights/RaceData)."
+    )
+    lines.append("")
+    lines.append("## License")
+    lines.append("")
+    lines.append(
+        "[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). "
+        "**Non-commercial use only.** For any other use, including commercial use, "
+        "contact the jolpica-f1 project (admin@jolpi.ca)."
+    )
     lines.append("")
     return "\n".join(lines) + "\n"
 

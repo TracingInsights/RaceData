@@ -63,9 +63,12 @@ Automated repository for downloading and archiving Formula 1 race datasets from 
 
 ## 🏎️ Overview
 
-This repository automatically downloads and maintains up-to-date Formula 1 race data from Kaggle datasets released under License CC0: Public Domain:
+This repository automatically downloads and maintains up-to-date Formula 1 race data from these Kaggle datasets:
 - [Formula 1 Race Data](https://www.kaggle.com/datasets/jtrotman/formula-1-race-data)
 - [Formula 1 Race Events](https://www.kaggle.com/datasets/jtrotman/formula-1-race-events)
+
+> [!IMPORTANT]
+> **Non-commercial use only.** The race data is provided by the [jolpica-f1](https://github.com/jolpica/jolpica-f1) project: the Kaggle datasets above take their recent data from jolpica-f1. It is licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) and subject to the [jolpica-f1 Terms of Use](https://github.com/jolpica/jolpica-f1/blob/main/TERMS.md). For any other use, including commercial use, contact the jolpica-f1 project (admin@jolpi.ca) first. See [Data Sources and Attribution](#data-sources-and-attribution) and [License](#license).
 
 **Automated Updates**: within 3 hours of the end of the race via GitHub Actions
 
@@ -413,13 +416,18 @@ This file contains estimates of virtual safety car periods in races. The keys ar
 ## Feedback
 If you have any feedback, please reach out to us at [https://tracinginsights.com/contact/](https://tracinginsights.com/contact/)
 
-## Credits
-*   [Ergast/Jolpica](https://github.com/jolpica/jolpica-f1)
-*   [jtrotman/formula-1-race-data](https://www.kaggle.com/datasets/jtrotman/formula-1-race-data)
-*   [jtrotman/formula-1-race-events](https://www.kaggle.com/datasets/jtrotman/formula-1-race-events)
+## Data Sources and Attribution
+*   Data provided by the [jolpica-f1](https://github.com/jolpica/jolpica-f1) project (the successor to the Ergast API), subject to its [Terms of Use](https://github.com/jolpica/jolpica-f1/blob/main/TERMS.md).
+*   [jtrotman/formula-1-race-data](https://www.kaggle.com/datasets/jtrotman/formula-1-race-data) and [jtrotman/formula-1-race-events](https://www.kaggle.com/datasets/jtrotman/formula-1-race-events) on Kaggle. Their recent data is also provided by jolpica-f1.
+
+If you use this data, credit the jolpica-f1 project as well as this repository.
 
 ## License
-[CC0 1.0 Universal license](https://github.com/TracingInsights/RaceData/blob/main/LICENSE.md)
+The data in this repository is licensed under the [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International license (CC BY-NC-SA 4.0)](https://creativecommons.org/licenses/by-nc-sa/4.0/), the license jolpica-f1 publishes its data under. The full text is in [LICENSE](LICENSE).
+
+*   **Non-commercial use only.** Any data sourced from jolpica-f1 may not be used commercially. Reselling it, or wrapping, proxying, mirroring or repackaging it and charging for access, is prohibited without a commercial license.
+*   **For any other use**, including commercial use, contact the jolpica-f1 project first (admin@jolpi.ca). Commercial licensing is available only to those helping to support the API. See the [jolpica-f1 Terms of Use](https://github.com/jolpica/jolpica-f1/blob/main/TERMS.md).
+*   **Attribution and ShareAlike.** Credit jolpica-f1 and this repository, and share anything you build from the data under the same license.
 
 ## Notice
 TracingInsights and this website are unofficial and are not associated in any way with the Formula 1 companies. F1, FORMULA ONE, FORMULA 1, FIA FORMULA ONE WORLD CHAMPIONSHIP, GRAND PRIX and related marks are trade marks of Formula One Licensing B.V.

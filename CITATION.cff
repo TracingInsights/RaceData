@@ -11,7 +11,7 @@ identifiers:
 - type: swh
   value: swh:1:dir:2e41a5647d20f090853a11e1fd12a97274f4bb64;origin=https://doi.org/10.5281/zenodo.17364984;visit=swh:1:snp:db2960c24977c40b8d3c692071bee6ffa90befff;anchor=swh:1:rel:3dab8491eed54cdbc105be13d699deb98b2877d4;path=TracingInsights-RaceData-ba16cd2
 license:
-- cc0-1.0
+- CC-BY-NC-SA-4.0
 message: If you use this software, please cite it using the metadata from this file.
 repository-code: https://github.com/TracingInsights/RaceData/tree/SINGP
 title: 'TracingInsights/RaceData: 2025 SINGP'

@@ -8,5 +8,4 @@ dependencies = [
     "kagglehub==1.0.3",
     "kagglesdk==0.1.38",
     "huggingface-hub==2.3.0",
-    "requests==2.34.2",
 ]
